@@ -24,12 +24,10 @@ namespace GTA6Spelers
             Speeltijd = speeltijd;
         }
 
-        public string langeofkortemissie()
+        public string LangeofKorteMissie()
         {
 
             
-
-
             if (Speeltijd>25)
             {
                 return "Lang";

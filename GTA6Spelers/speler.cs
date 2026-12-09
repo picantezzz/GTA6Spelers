@@ -1,14 +1,19 @@
-﻿using System;
+﻿using GTA6Spelers;
+using MySqlX.XDevAPI.Common;
+using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
-
+List<Missie> missies = new List<Missie>();
+int langofkort =
 namespace GTA6Spelers
 {
-    List<Missie> missies = new List<Missie>();
+    
     internal class speler
     {
+       
         public string Achernaam { get; set; }
         public string Gamertag { get; set; }
         public int Id { get; set; }
@@ -45,36 +50,36 @@ namespace GTA6Spelers
 
         }
 
-        public int AantalMissies()
-        {
-
-            foreach (var missie in missies)
-            {
-
-            }
-
-        }
-
         public int AantalkorteMissies()
         {
-            int aantalkortemissies;
-
-                if ()
+            
+            if ()
             {
 
             }
-            
+
         }
 
         public int AantallangeMissies()
         {
 
+           
+
+        }
+        public int AantalMissies()
+        {
+            int aantalvolbrachtemissies = 0;
+
+            return aantalvolbrachtemissies++;
+            
 
         }
 
+        
+
         public override string ToString()
         {
-            return {Gamertag}
+            return Gamertag;
         }
 
         public int totalebeloningen()
@@ -89,7 +94,8 @@ namespace GTA6Spelers
         }
         public void voegmissietoe(Missie missie)
         {
-           Missie missie = 
+
+            missies.Add(missie);
             
 
         }
